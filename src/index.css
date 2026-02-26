@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* Theme tokens */
+@theme {
+  --color-ecoBrown: #5E3A1F;
+  --color-ecoGreen: #2F855A;
+  --color-ecoGreen-600: #276749;
+  --font-eco: "Poppins", ui-sans-serif, system-ui;
+}
+
+html { font-family: var(--font-eco); }
+
+/* Light */
+:root {
+  --surface: #F3EBDD;
+  --panel: #FFFFFF;
+  --elevated: #FFFFFF;
+
+  --text: #1F2937;
+  --muted: #6B7280;
+  --border: #E5E7EB;
+
+  --brand: #5E3A1F;
+  --brand-contrast: #FFFFFF;
+  --cta: #2F855A;
+  --cta-hover: #276749;
+}
+
+/* Dark (soft dim) */
+html.dark {
+  --surface: #232320;
+  --panel: #2B2A27;
+  --elevated: #32312D;
+
+  --text: #EDE8DF;
+  --muted: #C6C1B8;
+  --border: #3A3A36;
+
+  --brand: #5E3A1F;
+  --brand-contrast: #FFFFFF;
+  --cta: #2F855A;
+  --cta-hover: #2B6F4E;
+}
+
+/* Surfaces */
+body { background: var(--surface); color: var(--text); }
+.surface { background: var(--surface); color: var(--text); }
+.panel { background: var(--panel); color: var(--text); }
+.elevated { background: var(--elevated); color: var(--text); }
+
+/* Text & borders */
+.text-muted { color: var(--muted); }
+.border-token { border-color: var(--border); }
+
+/* Brand / CTA */
+.brand-surface { background: var(--brand); color: var(--brand-contrast); }
+.btn-cta { background: var(--cta); color: #fff; }
+.btn-cta:hover { background: var(--cta-hover); }
+
+/* Forms */
+input, select, textarea {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
